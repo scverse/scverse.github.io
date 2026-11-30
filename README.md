@@ -10,6 +10,9 @@ Most of the times, only the content has to be modified.
 Content is stored as [TOML](https://toml.io/en/) in `.md` files in [`/content`](/content).
 To modify the contents of the tutorials page, for example, one has to look inside [`/content/learn/_index.md`](/content/learn/_index.md).
 
+The announcement banner shown on scverse packages’ docs (via [scverse-doc](https://github.com/scverse/scverse-doc)) lives in [`/content/announcement.md`](/content/announcement.md).
+Write the announcement there, or leave it empty for no banner; its front matter explains what styling is available.
+
 ### Styles
 
 For style sheets, [SCSS](https://sass-lang.com/) is used:
