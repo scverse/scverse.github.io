@@ -1,6 +1,13 @@
 // Blog index (layouts/blog/list.html); layouts/partials/head.html loads it only in the blog section
 @use "../lib/breakpoints" as *;
 
+// Plots with a white background in posts: invert lightness, keep hues
+@media (prefers-color-scheme: dark) {
+    .dark-invert {
+        filter: invert(1) hue-rotate(180deg);
+    }
+}
+
 .blog-content {
     h1 {
         margin-bottom: 0.5rem;

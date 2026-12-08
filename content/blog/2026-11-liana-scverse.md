@@ -45,12 +45,16 @@ Both examples below use the same MERFISH section of the adult mouse brain ([Yao 
 LRIC (`li.mt.lric`) shows at which distances a ligand-receptor pair is enriched, and whether that comes from the cell types sitting together or from the ligand and receptor expression.
 For example, in the hippocampus, Ntf3→Ntrk3 is enriched around 40–60 µm, driven by both cell-type co-localisation and ligand-receptor expression (see the [LRIC tutorial](https://liana.readthedocs.io/en/stable/tutorials/notebooks/LRIC_tutorial.html)).
 
-<img src="/img/blog/lric_ntf3_ntrk3.webp" style="max-width: 100%;" alt="LRIC curve for Ntf3 to Ntrk3 from glutamatergic neurons to neuroblasts in the hippocampus, split into co-localisation and expression terms" />
+<figure class="text-center my-5">
+  <img src="/img/blog/lric_ntf3_ntrk3.webp" class="dark-invert" style="max-width: 100%;" alt="LRIC curve for Ntf3 to Ntrk3 from glutamatergic neurons to neuroblasts in the hippocampus, split into co-localisation and expression terms" />
+</figure>
 
 The Inflow score (`li.mt.inflow`) measures how strongly each cell receives a ligand signal from a given sender cell type in its spatial neighbourhood.
 Across the whole section, Ntf3→Ntrk3 inflow from glutamatergic neurons concentrates along the dentate gyrus of the hippocampus (outlined) (see the [Inflow tutorial](https://liana.readthedocs.io/en/stable/tutorials/notebooks/inflow_score.html)).
 
-<img src="/img/blog/inflow_ntf3_ntrk3.webp" style="max-width: 100%;" alt="Spatial map of Ntf3 to Ntrk3 inflow from glutamatergic neurons in a coronal mouse brain section, with the hippocampus outlined" />
+<figure class="text-center my-5">
+  <img src="/img/blog/inflow_ntf3_ntrk3.webp" class="dark-invert" style="max-width: 100%;" alt="Spatial map of Ntf3 to Ntrk3 inflow from glutamatergic neurons in a coronal mouse brain section, with the hippocampus outlined" />
+</figure>
 
 ## Version 2.0 follows scverse conventions
 

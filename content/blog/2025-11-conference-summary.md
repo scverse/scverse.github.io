@@ -43,7 +43,7 @@ Thanks to our generous sponsors, the scverse conference was also able to provide
 
 ### Keynote Speakers
 
-<figure style="margin: 1rem 0; text-align: center;">
+<figure class="text-center my-5">
   <img src="/img/blog/conference2025/conference2025-keynote.webp" style="max-width: 80%; border-radius: 8px;" alt="John Marioni keynote" />
   <figcaption style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">John Marioni, Genentech</figcaption>
 </figure>
