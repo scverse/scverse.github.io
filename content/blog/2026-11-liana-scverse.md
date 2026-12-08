@@ -1,6 +1,6 @@
 +++
 title = "LIANA+ moves to scverse"
-date = 2026-11-09T00:00:05+01:00
+date = 2026-11-15T00:00:05+01:00
 description = "LIANA+ 2.0 lives in the scverse organization and follows scverse conventions."
 author = "Muskan Hashim, Daniel Dimitrov"
 draft = false
