@@ -63,15 +63,15 @@ The release also includes an audit of the codebase with several fixes that affec
 
 If you already use LIANA+, most of what changes for you comes down to import paths and a few defaults:
 
-| 1.x | 2.0 |
-| --- | --- |
-| `li.ut.spatial_neighbors` and other preprocessing helpers | `li.pp` |
-| `li.ut.get_factor_scores` and related helpers | `li.ms` |
-| `li.mu` | renamed to `li.ms` (multisample) |
-| `li.testing` | renamed to `li.ds` (datasets) |
-| `use_raw=True` by default | `use_raw=False`; pass `use_raw=True` to keep reading `.raw` |
-| spatial weighting whenever `obsm["spatial"]` exists | opt-in via `spatial_key` |
-| `expr_prop=0.1` in single-cell methods and `rank_aggregate` | `expr_prop=0.05` |
+  | 1.x                                                         | 2.0                                                         |
+  | ----------------------------------------------------------- | ----------------------------------------------------------- |
+  | `li.ut.spatial_neighbors` and other preprocessing helpers   | `li.pp`                                                     |
+  | `li.ut.get_factor_scores` and related helpers               | `li.ms`                                                     |
+  | `li.mu`                                                     | renamed to `li.ms` (multisample)                            |
+  | `li.testing`                                                | renamed to `li.ds` (datasets)                               |
+  | `use_raw=True` by default                                   | `use_raw=False`; pass `use_raw=True` to keep reading `.raw` |
+  | spatial weighting whenever `obsm["spatial"]` exists         | opt-in via `spatial_key`                                    |
+  | `expr_prop=0.1` in single-cell methods and `rank_aggregate` | `expr_prop=0.05`                                            |
 
 ## Get started
 
