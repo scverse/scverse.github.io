@@ -11,8 +11,7 @@ The history of this page is in the [website repository](https://github.com/scver
 The scverse core team runs scverse.org, and the project is fiscally sponsored by [NumFOCUS](https://numfocus.org/), a US nonprofit.
 For questions about your data, write to [privacy@scverse.org](mailto:privacy@scverse.org).
 
-This page covers scverse.org, its subdomains, and the project pages that the scverse GitHub organization publishes under scverse.org.
-The documentation of our packages, such as [scanpy.scverse.org](https://scanpy.scverse.org) and [anndata.scverse.org](https://anndata.scverse.org), is hosted by Read the Docs under its own [privacy policy](https://docs.readthedocs.com/platform/stable/privacy-policy.html).
+This page covers scverse.org, its subdomains, and the project pages that the scverse GitHub organization publishes under scverse.org. The documentation of our packages, such as [scanpy.scverse.org](https://scanpy.scverse.org) and [anndata.scverse.org](https://anndata.scverse.org), is hosted by Read the Docs under its own [privacy policy](https://docs.readthedocs.com/platform/stable/privacy-policy.html).
 These documentation pages load a short banner from scverse.org, so reading them also sends a request to scverse.org through Cloudflare.
 Services we link to, such as Zulip, Discourse, GitHub, YouTube, LinkedIn or Bluesky, have their own privacy policies.
 
