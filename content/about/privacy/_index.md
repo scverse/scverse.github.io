@@ -24,7 +24,8 @@ When you visit, the following happens:
 - **Cloudflare** delivers and protects the site.
   Every request passes through Cloudflare, which processes your IP address, the page you request, the referring page and your browser’s user agent.
   Members of the core team who manage the site can see traffic statistics in the Cloudflare dashboard, including the most frequent IP addresses.
-  Cloudflare also shares aggregate statistics about our pages with search and AI services, so that they can find new and changed pages. These statistics contain page addresses, request counts, countries and device types, and no personal data.
+  Cloudflare also shares aggregate statistics about our pages with search and AI services, so that they can find new and changed pages.
+  These statistics contain page addresses, request counts, countries and device types, and no personal data.
 - **Cloudflare Web Analytics** counts page views with a small script.
   The script stores nothing in your browser and does not fingerprint you.
   We see page views by page, referring site, country, browser, operating system and device type.
