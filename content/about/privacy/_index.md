@@ -11,7 +11,7 @@ The history of this page is in the [website repository](https://github.com/scver
 The scverse core team runs scverse.org, and the project is fiscally sponsored by [NumFOCUS](https://numfocus.org/), a US nonprofit.
 For questions about your data, write to [privacy@scverse.org](mailto:privacy@scverse.org).
 
-This page covers scverse.org and the project pages that the scverse GitHub organization publishes under it.
+This page covers scverse.org, its subdomains, and the project pages that the scverse GitHub organization publishes under scverse.org.
 The documentation of our packages, such as [scanpy.scverse.org](https://scanpy.scverse.org) and [anndata.scverse.org](https://anndata.scverse.org), is hosted by Read the Docs under its own [privacy policy](https://docs.readthedocs.com/platform/stable/privacy-policy.html).
 These documentation pages load a short banner from scverse.org, so reading them also sends a request to scverse.org through Cloudflare.
 Services we link to, such as Zulip, Discourse, GitHub, YouTube, LinkedIn or Bluesky, have their own privacy policies.
@@ -29,8 +29,11 @@ When you visit, the following happens:
 - **Cloudflare Web Analytics** counts page views with a small script.
   The script stores nothing in your browser and does not fingerprint you.
   We see page views by page, referring site, country, browser, operating system and device type.
-- **GitHub Pages** hosts the files of the site.
+- **GitHub Pages** hosts the files of the site and of most subdomains.
   GitHub logs visitor IP addresses for security purposes.
+- **Amazon Web Services** (CloudFront) stores the example datasets you download from exampledata.scverse.org, and receives your download requests through Cloudflare, including your IP address.
+- Some pages, such as our guides and event pages, load code libraries from the public content delivery networks jsDelivr, cdnjs and unpkg.
+  These services receive your IP address when your browser fetches the files.
 
 ## Purpose and legal basis
 
@@ -39,8 +42,8 @@ The legal basis is our legitimate interest under Article 6(1)(f) of the EU Gener
 
 ## Transfers outside the EU
 
-Cloudflare and GitHub are US companies.
-Both are certified under the EU–US Data Privacy Framework, which the European Commission recognized as providing adequate protection in its decision of 10 July 2023.
+Cloudflare, GitHub and Amazon are US companies.
+All three are certified under the EU–US Data Privacy Framework, which the European Commission recognized as providing adequate protection in its decision of 10 July 2023.
 Cloudflare processes the data on our behalf under its [Data Processing Addendum](https://www.cloudflare.com/cloudflare-customer-dpa/).
 
 ## How long data is kept
