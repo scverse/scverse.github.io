@@ -7,6 +7,21 @@ Most package documentation lives on dedicated external sites, linked below.
 This site (scverse.org) hosts the package index, tutorials, project governance, events, and the blog.
 Every core and community package in the scverse ecosystem registry is listed below, with what it does, how to install it and where its docs live.
 
+## Where to go for what
+
+Start with a core package when one covers the task; the ecosystem packages further down cover more specialised methods.
+
+- Store, read or write single-cell data (`.h5ad`, `.zarr`): [AnnData](https://anndata.scverse.org/). Several modalities per sample (`.h5mu`): [MuData](https://mudata.scverse.org/).
+- Spatial omics data with images, segmentation shapes and transcript points: [SpatialData](https://spatialdata.scverse.org/). Readers for Visium, Xenium, MERSCOPE, CosMx and other platforms are in [spatialdata-io](https://spatialdata.scverse.org/projects/io/).
+- A standard scRNA-seq workflow (quality control, normalization, clustering, UMAP, marker genes): [Scanpy](https://scanpy.scverse.org/).
+- Spatial statistics on cells or spots (spatial neighbors graph, neighborhood enrichment, co-occurrence, Moran's I, ligand-receptor analysis): [Squidpy](https://squidpy.scverse.org/). Its tutorials and examples are also available as Markdown, indexed at https://scverse.org/squidpy/llms.txt.
+- Data integration, batch correction and probabilistic models: [scvi-tools](https://docs.scvi-tools.org/). Running a Scanpy or Squidpy workflow on a GPU: [rapids-singlecell](https://rapids-singlecell.scverse.org/).
+- Perturbation screens: [Pertpy](https://pertpy.scverse.org/). Pathway and transcription factor activity: [decoupler](https://decoupler.scverse.org/). T and B cell receptors: [Scirpy](https://scirpy.scverse.org/). scATAC-seq: [SnapATAC2](https://snapatac2.scverse.org/). Multimodal analysis: [Muon](https://muon.scverse.org/).
+- Anything else: search the ecosystem sections below by field, or the machine-readable [package registry](https://scverse.org/ecosystem-packages/packages.json).
+- Questions about using a package: [Discourse](https://discourse.scverse.org/). Bugs: the package's GitHub issues.
+
+The documentation sites on `*.scverse.org` return Markdown instead of HTML when you request a page with the header `Accept: text/markdown`.
+
 ## Core packages
 
 Foundational packages maintained by the scverse core team.
