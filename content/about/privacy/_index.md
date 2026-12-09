@@ -11,8 +11,9 @@ The history of this page is in the [website repository](https://github.com/scver
 The scverse core team runs scverse.org. scverse is a fiscally sponsored project of [NumFOCUS, Inc.](https://numfocus.org/), a US nonprofit.
 For questions about your data, write to [privacy@scverse.org](mailto:privacy@scverse.org).
 
-This page covers scverse.org, its subdomains (e.g., snapatac2.scverse.org), and the project pages that the scverse GitHub organization publishes under scverse.org (e.g., scverse.org/gget/).
-It does not cover services we link to, such as Zulip, Discourse, GitHub, Read the Docs, YouTube, LinkedIn or Bluesky, which have their own privacy policies.
+This page covers scverse.org and the project pages that the scverse GitHub organization publishes under it.
+The documentation of our packages, such as [scanpy.scverse.org](https://scanpy.scverse.org) and [anndata.scverse.org](https://anndata.scverse.org), is hosted by Read the Docs, which follows its own [privacy policy](https://docs.readthedocs.com/platform/stable/privacy-policy.html).
+The same goes for services we link to, such as Zulip, Discourse, GitHub, YouTube, LinkedIn or Bluesky.
 
 ## What we collect
 
@@ -27,7 +28,7 @@ When you visit, the following happens:
   We see page views by page, referring site, country, browser, operating system and device type, for up to six months.
 - **GitHub Pages** hosts the files of the site.
   GitHub logs visitor IP addresses for security purposes.
-- The documentation sites of scverse packages load a short announcement banner from scverse.org. Reading package documentation therefore also sends a request to scverse.org through Cloudflare.
+- The documentation of scverse packages, e.g., scanpy and anndata, loads a short announcement banner from scverse.org. Reading the documentation therefore also sends a request to scverse.org through Cloudflare.
 - Cloudflare shares aggregate statistics about our pages with search and AI services, so that they can find new and changed pages.
   These statistics contain page addresses, request counts, countries and device types, and Cloudflare leaves out country and device data for pages with few visitors.
   They contain no personal data.
