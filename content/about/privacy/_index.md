@@ -3,7 +3,7 @@ title = "Privacy"
 description = "What data scverse.org collects, who processes it, and how to contact us about it."
 +++
 
-\_Last updated: 9 December 2026.
+\Last updated: 9 December 2026.
 The history of this page is in the [website repository](https://github.com/scverse/scverse.github.io/commits/main/content/about/privacy/_index.md).\_
 
 ## Who runs this website
