@@ -55,6 +55,12 @@ sub = "Scanpy, AnnData and the tools around them each started out in a single la
 	text = "Where we stand on AI-assisted contributions, and what we ask of you before you open the pull request."
 
 [[documents]]
+	title = "Privacy"
+	icon = "bi-lock"
+	url = "/about/privacy/"
+	text = "What scverse.org collects when you visit, who processes it, and how to contact us about it."
+
+[[documents]]
 	title = "People"
 	icon = "bi-people"
 	url = "/people/"

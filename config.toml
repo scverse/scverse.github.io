@@ -29,6 +29,10 @@ weight = 30
 name = "AI policy"
 pageRef = "/about/ai_policy"
 weight = 40
+[[menus.governance]]
+name = "Privacy"
+pageRef = "/about/privacy"
+weight = 50
 
 # No content uses tags or categories, so turn off Hugo's built-in taxonomies:
 # they only generated empty /tags/ and /categories/ pages and a missing-template warning.
