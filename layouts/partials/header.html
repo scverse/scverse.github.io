@@ -111,10 +111,9 @@
             </a>
             <div class="menu" aria-labelledby="about-menu">
               <a class="menu-item" href="/about">About scverse</a>
-              <a class="menu-item" href="/about/mission">Mission statement</a>
-              <a class="menu-item" href="/about/roles">Roles</a>
-              <a class="menu-item" href="/about/code_of_conduct">Code of Conduct</a>
-              <a class="menu-item" href="/about/ai_policy">AI Policy</a>
+              {{ range site.Menus.governance }}
+                <a class="menu-item" href="{{ .URL }}">{{ .Name }}</a>
+              {{ end }}
               <a class="menu-item" href="/partners">Partners</a>
               <a class="menu-item" href="/stats">Statistics</a>
               <a class="menu-item" href="/design">Media kit</a>
