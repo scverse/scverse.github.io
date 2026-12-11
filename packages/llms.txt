@@ -1,0 +1,155 @@
+# scverse ecosystem packages
+
+> Community packages built on the scverse data structures (AnnData, MuData, SpatialData). Check the core packages at https://scverse.org/llms.txt first, and use these for more specialised methods. Each line says what the package does, how to install it and where its docs are.
+
+## scRNA-seq
+
+- [AmbiDose](https://ambidose.readthedocs.io): AmbiDose removes ambient RNA from droplet scRNA-seq by pinning soup composition on empty droplets, assigning a per-cell dose along that profile, and subtracting a rank-1 term from observed nonzero counts with gene-name-free native-gene protection. Install: `pip install ambidose`.
+- [AnnZarro](https://annzarro.readthedocs.io/): Read-only browser viewer for AnnData (Zarr, h5ad) built around cell-by-cell and gene-by-gene matrices: linked cell and gene plots and tables, focus and selection across panels, and shareable deep links, as a web server or a desktop app. Install: `pip install annzarro`.
+- [benGRN](https://www.jkobject.com/benGRN): Benchmarking tool for gene network inference from single cell RNAseq methods. Install: `pip install bengrn`.
+- [biolord](https://biolord.readthedocs.io/): biolord (biological representation disentanglement) is a deep generative framework for disentangling known and unknown attributes in single-cell data. Install: `pip install biolord`.
+- [Cell_BLAST](https://cblast.readthedocs.io/): Cell BLAST is a cell querying tool for single-cell transcriptomics data. Install: `pip install Cell-BLAST`.
+- [CellAnnotator](https://cell-annotator.readthedocs.io/): CellAnnotator is a lightweight tool to query large language models for cell type labels in scRNA-seq data. Install: `pip install cell-annotator`.
+- [CellMapper](https://cellmapper.readthedocs.io/): CellMapper is a leightweight tool to transfer labels, expression values and embeddings from reference to query datasets using k-NN mapping. Install: `pip install cellmapper`.
+- [CellphoneDB](https://cellphonedb.readthedocs.io/): CellphoneDB is a publicly available repository of HUMAN curated receptors, ligands and their interactions paired with a tool to interrogate your own single-cell transcriptomics data (or even bulk transcriptomics data if your samples represent pure populations!). Install: `pip install cellphonedb`.
+- [CellRank](https://cellrank.readthedocs.io/): CellRank is a toolkit to uncover cellular dynamics based on Markov state modeling of single-cell data. Install: `pip install cellrank`.
+- [cellxgene](https://docs.cellxgene.cziscience.com/): CZ CELLxGENE Annotate (pronounced “cell-by-gene”) is an interactive data explorer for single-cell datasets, such as those coming from the Human Cell Atlas. Install: `pip install cellxgene`.
+- [Cirrocumulus](https://cirrocumulus.readthedocs.io/): Cirrocumulus is an interactive visualization tool for large-scale single-cell genomics data. Install: `pip install cirrocumulus`.
+- [clone2vec](https://clone2vec.readthedocs.io/): clone2vec is a Python package for analysis of lineage tracing coupled with single-cell RNA-Seq. Install: `pip install clone2vec`.
+- [delnx](https://delnx.readthedocs.io/): delnx is a python package for differential expression analysis of (single-cell) genomics data. Install: `pip install delnx`.
+- [DOTools_py](https://dotools-py.readthedocs.io/): Convenient and user-friendly package to streamline common workflows in single-cell RNA sequencing data analysis with improved visualisation. Install: `pip install DOtools-py`.
+- [DoubletDetection](https://doubletdetection.readthedocs.io/): DoubletDetection is a Python3 package to detect doublets (technical errors) in single-cell RNA-seq count matrices. Install: `pip install doubletdetection`.
+- [DRVI](https://drvi.readthedocs.io/): DRVI is a tool for the unsupervised disentanglement and integration of single-cell omics. Install: `pip install drvi-py`.
+- [eschr](https://eschr.readthedocs.io/): ESCHR is an ensemble clustering method that provides hard clustering along with uncertainty scores and soft clustering outputs for enhanced interpretability. Install: `pip install eschr`.
+- [fava](https://github.com/mikelkou/fava/blob/main/README.md): FAVA uses Variational Autoencoders to infer functional associations from large-scale scRNA-seq (and proteomics) data. Install: `pip install favapy`.
+- [GPTBioInsightor](https://gptbioinsightor.readthedocs.io/): GPTBioInsightor is a tool designed for single-cell data analysis, particularly beneficial for newcomers to a biological field or those in interdisciplinary areas who may lack sufficient biological background knowledge. Install: `pip install gptbioinsightor`.
+- [gssnng](https://gssnng.readthedocs.io/): Single-cell gene set scoring with nearest neighbor graph smoothed data. Install: `pip install gssnng`.
+- [hotspot](https://hotspot.readthedocs.io/): Hotspot is a tool for identifying informative genes (and gene modules) in a single-cell dataset. Install: `pip install hotspotsc`.
+- [illico](https://github.com/remydubois/illico): illico runs fast, CPU-based, wilcoxon rank-sum tests to identify differentially expressed genes for single-cell RNA-seq data. Install: `pip install illico`.
+- [infercnvpy](https://infercnvpy.readthedocs.io/): Infer copy number variation (CNV) from scRNA-seq data. Install: `pip install infercnvpy`.
+- [kompot](https://kompot.readthedocs.io/): Statistical framework for holistic comparison of multi-condition single-cell datasets over continuous phenotypic manifolds. Install: `pip install kompot`.
+- [liana](https://liana.scverse.org/): Python package to infer cell-cell communication events from omics data using a collection of methods. Install: `pip install liana`.
+- [NicheNetPy](https://saeyslab.github.io/nichenetpy/nichenetpy.html): The goal of NicheNet is to study intercellular communication from a computational perspective. Install: `pip install nichenetpy`.
+- [Palantir](https://palantir.readthedocs.io/): Palantir is an algorithm to align cells along differentiation trajectories. Install: `pip install palantir`.
+- [ParTIpy](https://partipy.readthedocs.io/): Implements Pareto task inference and archetypal analysis for analyzing functional trade-offs in single-cell and spatial omics data. Install: `pip install partipy`.
+- [pegasus](https://pegasus.readthedocs.io/): Pegasus is a tool for analyzing transcriptomes of millions of single cells. Install: `pip install pegasuspy`.
+- [popV](https://popv.readthedocs.io/): p(opular)V(oting) is a consensus tool for transfering labels from an annotated reference dataset to an unannotated query dataset. Install: `pip install popv`.
+- [pycea](https://pycea.readthedocs.io/): Pycea is a Python toolkit for single-cell lineage tracing analysis and visualization. Install: `pip install pycea-lineage`.
+- [pyCrossTalkeR](https://pycrosstalker.readthedocs.io): pyCrossTalkeR is a framework for network analysis and visualisation of LR networks. Install: `pip install pycrosstalker`.
+- [pyLemur](https://pyLemur.readthedocs.io/): Python implementation of the LEMUR algorithm for analyzing multi-condition single-cell RNA-seq data. Install: `pip install pyLemur`.
+- [pySCENIC](https://pyscenic.readthedocs.io/): pySCENIC is a lightning-fast python implementation of the SCENIC pipeline (Single-Cell rEgulatory Network Inference and Clustering) which enables biologists to infer transcription factors, gene regulatory networks and cell types from single-cell RNA-seq data. Install: `pip install pyscenic`.
+- [pyUCell](https://pyucell.readthedocs.io/): pyUCell is a package for evaluating gene signatures in single-cell datasets. Install: `pip install pyucell`.
+- [scanpro](https://scanpro.readthedocs.io/): robust cell proportion analysis for single cell data. Install: `pip install scanpro`.
+- [scATrans](https://scatrans.readthedocs.io): scATrans is a Python package for mechanism-aware single-cell differential analysis. Install: `pip install scatrans`.
+- [scCellFie](https://sccellfie.readthedocs.io/): scCellFie infers metabolic activities from single-cell and spatial transcriptomics and offers a variety of downstream analyses. Install: `pip install sccellfie`.
+- [scFair](https://scfair.readthedocs.io): scFair is a drop-in Python alternative to scanpy.pp.highly_variable_genes that addresses two silent failure modes in single-cell HVG selection: it sizes n_top_genes automatically instead of requiring a guessed gene count, and it uses same-rank extension so that rare cell-type markers are not lost to majority-biased ranking. Install: `pip install scfair`.
+- [scFates](https://scfates.readthedocs.io/): A scalable python package for tree inference and advanced pseudotime analysis from scRNAseq data. Install: `pip install scFates`.
+- [scGen](https://scgen.readthedocs.io/): scGen is a generative model to predict single-cell perturbation response across cell types, studies and species. Install: `pip install scgen`.
+- [schist](https://schist.readthedocs.io/): schist applies Stochastic Block Models (SBM) to the analysis of single cell data, in particular to identify cell populations. Install: `conda install -c conda-forge schist`.
+- [scib](https://scib.readthedocs.io/): Evaluating single-cell data integration methods. Install: `pip install scib`.
+- [scib-metrics](https://scib-metrics.readthedocs.io/): scib-metrics provides accelerated, Python-only implementations of the scIB metrics for benchmarking single-cell data integration methods, using JAX for jit-compilation and hardware acceleration. Install: `pip install scib-metrics`.
+- [scib-rapids](https://scib-rapids.readthedocs.io/): GPU-accelerated single-cell integration benchmarking metrics using RAPIDS (cuML, CuPy) as a drop-in replacement for the JAX-based metrics in scib-metrics. Install: `pip install scib-rapids`.
+- [scPRINT](https://cantinilab.github.io/scPRINT/): A single cell foundation model for Gene network inference and more…. Install: `pip install scprint`.
+- [scPRINT-2](https://cantinilab.github.io/scPRINT-2/): A next generation single cell foundation model. Install: `pip install scprint2`.
+- [SCTpy](https://github.com/Bowen-Man/SCTpy#readme): SCTransform normalization for raw UMI counts with AnnData support. Install: `pip install sct-python`.
+- [scTriangulate](https://sctriangulate.readthedocs.io/page/get_started.html): Python package to mix-and-match conflicting clustering results in single cell analysis and generate reconciled clustering solutions. Install: `pip install sctriangulate`.
+- [scVelo](https://scvelo.readthedocs.io/): scVelo is a scalable toolkit for RNA velocity analysis in single cells, based on Bergen et al., Nature Biotech, 2020. Install: `pip install scvelo`.
+- [scxmatch](https://github.com/bionetslab/scxmatch): Single-cell Cross Match (scxmatch) is a is a Python package that implements Rosenbaum’s cross-match test using distance-based matching to assess distribution shifts between two groups of high-dimensional data. Install: `conda install -c bioconda scxmatch`.
+- [sift-sc](https://sift-sc.readthedocs.io/): SiFT is a computational framework which aims to uncover the underlying structure by filtering out previously exposed biological signals. Install: `pip install sift-sc`.
+- [Sobolev Alignment](https://sobolev-alignment.readthedocs.io/): Sobolev alignment of deep probabilistic models for comparing single cell profiles from pre-clinical models and patients. Install: `pip install sobolev-alignment`.
+- [Symphonypy](https://github.com/potulabe/symphonypy): Symphonypy is a pure Python port of Symphony label transfer algorithm for reference-based cell type annotation. Install: `pip install symphonypy`.
+- [TAU Community Detection](https://github.com/HillelCharbit/TAU#readme): Evolutionary graph community detection combining genetic search with Leiden refinement, with native support for clustering Scanpy neighbor graphs stored in AnnData. Install: `pip install tau-community-detection`.
+
+## Spatial
+
+- [AESTETIK](https://github.com/ratschlab/aestetik#readme): Convolutional autoencoder that learns spot representations from spatial transcriptomics by jointly integrating transcriptomics, morphology (H&E), and spatial-neighborhood topology. Install: `pip install aestetik`.
+- [bento-tools](https://bento-tools.readthedocs.io/): A Python toolkit for subcellular analysis of spatial transcriptomics data. Install: `pip install bento-tools`.
+- [cell2location](https://cell2location.readthedocs.io/): Cell2location is a Bayesian model that can resolve fine-grained cell types in spatial transcriptomic data and create comprehensive cellular maps of diverse tissues. Install: `pip install cell2location`.
+- [CellCharter](https://cellcharter.readthedocs.io/): CellCharter is a framework to identify, characterize and compare spatial domains from spatial omics and multi-omics data. Install: `pip install cellcharter`.
+- [cuspa](https://nvidia.github.io/cuspa/): Lightweight GPU-accelerated spatial operations for spatial omics, with CUDA kernels and Python APIs for point-in-polygon queries, overlap detection, and cell-level aggregation. Install: `pip install cuspa`.
+- [dvp-io](https://dvp-io.readthedocs.io): Read/write functions to and from spatialdata for Deep Visual Proteomics. Install: `pip install dvp-io`.
+- [flashdeconv](https://github.com/cafferychen777/flashdeconv#readme): FlashDeconv is a high-performance spatial transcriptomics deconvolution tool that enables cell type mapping at atlas scale. Install: `pip install flashdeconv`.
+- [grassp](https://public.czbiohub.org/comp.bio/grassp/): grassp (GRaph-based Analysis of Subcellular/Spatial Proteomics) is a Python module for fast, flexible, and scalable analysis of mass-spectrometry-based subcellular proteomics datasets. Install: `pip install grassp`.
+- [harpy](https://harpy.readthedocs.io/): Harpy is a Python library for spatial multi-omics analysis on SpatialData, from image preprocessing and segmentation to analysis-ready AnnData tables. Install: `pip install harpy-analysis`.
+- [maxspin](https://maxspin.readthedocs.io/): An information theoretic approach to detecting spatially varying genes. Install: `pip install maxspin`.
+- [nichepca](https://nichepca.readthedocs.io/): A Python package for PCA-based spatial domain identification in single-cell spatial transcriptomics data. Install: `pip install nichepca`.
+- [novae](https://prism-oncology.github.io/novae/): Graph-based foundation model for spatial transcriptomics data. Install: `pip install novae`.
+- [SC2Spa](https://sc2spa.readthedocs.io/): SC2Spa is a deep learning-based tool for predicting the spatial coordinates of single cells based on transcriptome. Install: `pip install SC2Spa`.
+- [scviva-tools](https://scviva-tools.readthedocs.io/): scviva-tools is a consolidated spatial transcriptomics analysis toolkit built on scvi-tools, providing niche-aware representation learning (scVIVA), deconvolution (DestVI, Stereoscope), noise correction (ResolVI), imputation (GIMVI), and spatial mapping (Tangram) as first-class, interoperable models. Install: `pip install scviva-tools`.
+- [sopa](https://prism-oncology.github.io/sopa/): Technology-invariant pipeline for spatial-omics analysis that scales to millions of cells. Install: `pip install sopa`.
+- [spatial-eggplant](https://spatial-eggplant.readthedocs.io/): Python package designed to transfer information from multiple spatial-transcriptomics data sets to a single reference representing a Common Coordinate Framework (CCF). Install: `pip install spatial-eggplant`.
+- [SpatialContinuum](https://lukecele.github.io/spatial-continuum-oncology/): Biophysical reaction-diffusion transport solver, 3D perivascular sanctuary digital twin, and in silico Composite Resistance Index (CRI) cohort stratification engine for targeted lung oncology (RUO). Install: `pip install spatial-continuum`.
+- [spatialproteomics](https://sagar87.github.io/spatialproteomics): Spatialproteomics is an interoperable toolbox for analyzing highly multiplexed fluorescence image data. Install: `pip install spatialproteomics`.
+- [spatiomic](https://spatiomic.org): spatiomic is a computational library for the analysis of spatial proteomics, mainly via pixel-based clustering, differential cluster abundance analysis and spatial statistics. Install: `pip install spatiomic`.
+- [STMiner](https://stminerdoc.readthedocs.io/): Gene-centric spatial transcriptomics for deciphering complex spatial omics data. Install: `pip install stminer`.
+- [tangram](https://tangram-sc.readthedocs.io/): Spatial alignment and gene expression mapping of single cell transcriptomic data. Install: `pip install tangram-sc`.
+- [thyra](https://M4i-Imaging-Mass-Spectrometry.github.io/thyra/): Converts mass spectrometry imaging (MSI) data from Bruker, Waters, PHI and imzML into SpatialData. Install: `pip install thyra`.
+- [vitessce](https://vitessce.github.io/vitessce-python/): Vitessce is an integrative visualization framework for multimodal and 2D/3D spatially resolved single-cell data. Install: `pip install vitessce`.
+
+## Data structures
+
+- [annbatch](https://annbatch.readthedocs.io/): A data loader and io utilities for mini-batched data loading of on-disk AnnData files as well as in-memory data, co-developed by Lamin Labs and scverse. Install: `pip install annbatch`.
+- [anndataR](https://bioconductor.org/packages/anndataR/) (R): An R implementation of the AnnData object including native reading and writing of H5AD files and conversion to common R data structures. Install: `BiocManager::install("anndataR")`.
+- [annsel](https://annsel.readthedocs.io/): Annsel is a user-friendly library that brings familiar dataframe-style operations to AnnData objects such as selection, filtering and group by’s. Install: `pip install annsel`.
+- [GRnnData](https://cantinilab.github.io/GRnnData/): An overload of anndata to more easily work with gene networks. Install: `pip install grnndata`.
+- [spatialdataR](https://helenalc.github.io/spatialdataR) (R): spatialdataR provides an R interface to Python/scverse’s ‘spatialdata’ for unified spatial omics data handling. Install: `BiocManager::install("spatialdataR")`.
+- [TreeData](https://treedata.readthedocs.io/): TreeData is a lightweight wrapper around AnnData which adds two additional attributes, obst and vart, to store nx.DiGraph trees for observations and variables. Install: `pip install treedata`.
+- [wsidata](https://wsidata.readthedocs.io/): wsidata provides data structures and IO for whole slide image (WSI) analysis, built on SpatialData. Install: `pip install wsidata`.
+- [zellkonverter](https://bioconductor.org/packages/zellkonverter/) (R): An Bioconductor R package that enables reading and writing of H5AD files and conversion between AnnData and SingleCellExperiment objects by wrapping the Python anndata package. Install: `BiocManager::install("zellkonverter")`.
+
+## Multimodal
+
+- [ATLAS](https://atlas-smilies.readthedocs.io/): ATLAS is a framework for multi-omic trajectory inference from paired single-cell RNA and ATAC sequencing data. Install: `pip install atlas-smilies`.
+- [dynamo-release](https://dynamo-release.readthedocs.io/): Inclusive model of expression dynamics with metabolic labeling based scRNA-seq / multiomics, vector field reconstruction, potential landscape mapping, differential geometry analyses, and most probably paths / in silico perturbation predictions. Install: `pip install dynamo-release`.
+- [moscot](https://moscot.readthedocs.io/page/): moscot is a scalable toolbox for multiomics single-cell optimal transport applications. Install: `pip install moscot`.
+- [Mowgli](https://mowgli.readthedocs.io/): Paired single-cell multi-omics data integration with Optimal Transport-flavored Nonnegative Matrix Factorization. Install: `pip install mowgli`.
+- [omicverse](https://omicverse.readthedocs.io/): OmicVerse is the fundamental package for multi omics included bulk and single cell analysis with Python. Install: `pip install omicverse`.
+- [Panpipes](https://panpipes-pipelines.readthedocs.io/): A pipeline for multiomic single-cell and spatial transcriptomic data analysis. Install: `pip install panpipes`.
+- [PILOT](https://pilot.readthedocs.io/page/api.html): PILOT is a Python library for Detection of PatIent-Level distances from single cell genomics and pathomics data with Optimal Transport. Install: `pip install pilotpy`.
+- [SCALEX](https://scalex.readthedocs.io/): SCALEX is an integration and projection tool for atlas-level single-cell RNA-seq and ATAC-seq data. Install: `pip install SCALEX`.
+
+## Epigenomics
+
+- [CellOracle](https://morris-lab.github.io/CellOracle.documentation/): A computational tool that integrates single-cell transcriptome and epigenome profiles to infer gene regulatory networks (GRNs), critical regulators of cell identity. Install: `pip install celloracle`.
+- [epiScanpy](https://episcanpy.readthedocs.io/): EpiScanpy is a toolkit to analyse single-cell open chromatin (scATAC-seq) and single-cell DNA methylation (for example scBS-seq) data. Install: `pip install episcanpy`.
+- [GATAC](https://gatac.readthedocs.io/): GPU-accelerated single-cell ATAC-seq analysis built on RAPIDS. Install: `pip install gatac`.
+- [Multivelo](https://multivelo.readthedocs.io/page/api.html): A mechanistic model of gene expression that extends the popular RNA velocity framework by incorporating epigenomic data. Install: `pip install multivelo`.
+- [PEAKQC](https://loosolab.pages.gwdg.de/software/peakqc/): periodicity evaluation in scATAC-seq data for quality assessment. Install: `pip install peakqc`.
+- [pychromVAR](https://pychromvar.readthedocs.io/): A python pacakge for chromVAR. Install: `pip install pychromvar`.
+- [sincei](https://sincei.readthedocs.io/): sincei provides a flexible, easy-to-use command-line interface and python API to work with single-cell epigenomics data directly from BAM files. Install: `pip install sincei`.
+
+## Infrastructure
+
+- [Marsilea](https://marsilea.readthedocs.io): Marsilea is a declarative visualization library for composing complex, multi-panel figures such as annotated heatmaps, oncoprints and UpSet plots, where every side plot stays aligned with the main canvas under shared grouping, splitting and dendrogram-based reordering. Install: `pip install marsilea`.
+- [pcdl](https://github.com/elmbeech/physicelldataloader/blob/master/README.md): physicell data output loader for downstream data analysis in python3. Install: `pip install pcdl`.
+- [scDataLoader](https://www.jkobject.com/scDataLoader/): A dataloader for large single cell databases like cellxgene. Install: `pip install scdataloader`.
+- [scmcp](https://docs.scmcphub.org): A MCP server hub for scRNA-Seq analysis software. Install: `pip install scmcp`.
+
+## bulk RNA-seq
+
+- [ncountr](https://ncountr.readthedocs.io/): ncountr is the first Python package for end-to-end Nanostring nCounter gene expression analysis. Install: `pip install ncountr`.
+- [PyDESeq2](https://pydeseq2.readthedocs.io/): PyDESeq2 is a python package for bulk RNA-seq differential expression analysis. Install: `pip install pydeseq2`.
+- [pytximport](https://pytximport.readthedocs.io/): A Python port of the tximport R package for importing transcript-level quantification data from various RNA-seq quantification tools such as salmon and kallisto and summarizing it to the gene level. Install: `pip install pytximport`.
+- [Rectangle](https://rectanglepy.readthedocs.io/): Rectangle is a python package for computational deconvolution. Install: `pip install rectanglepy`.
+
+## Proteomics
+
+- [AlphaPeptTools](https://mannlabs.github.io/alphapepttools/index.html): AnnData-based downstream proteomics analysis package with comprehensive support of search engine report formats. Install: `pip install alphapepttools`.
+- [flowsom](https://flowsom.readthedocs.io/): The complete FlowSOM package known from R, now available in Python!. Install: `conda install -c conda-forge flowsom`.
+- [scyan](https://prism-oncology.github.io/scyan/): Biology-driven deep generative model for cell-type annotation in cytometry. Install: `pip install scyan`.
+
+## Imaging
+
+- [LazySlide](https://lazyslide.readthedocs.io/): LazySlide is a Python framework for whole slide image (WSI) analysis that integrates with the scverse ecosystem. Install: `pip install lazyslide`.
+- [mantispy](https://mantispy.readthedocs.io/): mantispy brings Cell Painting and other image-based profiling data into the scverse ecosystem, from reading what a pipeline wrote through quality control, normalization and batch correction to calling hits and evaluating what survived. Install: `pip install mantispy`.
+- [PathML](https://pathml.readthedocs.io/): An open-source toolkit for computational pathology and machine learning. Install: `pip install pathml`.
+
+## Adaptive immune cell receptor
+
+- [dandelion](https://sc-dandelion.readthedocs.io/): dandelion - A single cell BCR/TCR V(D)J-seq analysis package for 10X Chromium 5’ data. Install: `pip install sc-dandelion`.
+- [scXpand](https://scxpand.readthedocs.io/): scXpand is a machine learning framework for pan-cancer detection of T-cell clonal expansion directly from single-cell RNA sequencing (scRNA-seq), without paired T-cell receptor (TCR) sequencing. Install: `pip install scxpand`.
+
+## More
+
+- [Package registry (JSON)](https://scverse.org/ecosystem-packages/packages.json): full descriptions, tags, publications and other-language bindings for every package.
+- [Package index](https://scverse.org/packages/): the same list for humans.
