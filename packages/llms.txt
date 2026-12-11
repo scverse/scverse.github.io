@@ -5,6 +5,7 @@
 ## scRNA-seq
 
 - [AmbiDose](https://ambidose.readthedocs.io): AmbiDose removes ambient RNA from droplet scRNA-seq by pinning soup composition on empty droplets, assigning a per-cell dose along that profile, and subtracting a rank-1 term from observed nonzero counts with gene-name-free native-gene protection. Install: `pip install ambidose`.
+- [AnnoTuneAgent](https://annotuneagent.readthedocs.io): AnnoTuneAgent annotates clustered scRNA-seq. Install: `pip install annotuneagent`.
 - [AnnZarro](https://annzarro.readthedocs.io/): Read-only browser viewer for AnnData (Zarr, h5ad) built around cell-by-cell and gene-by-gene matrices: linked cell and gene plots and tables, focus and selection across panels, and shareable deep links, as a web server or a desktop app. Install: `pip install annzarro`.
 - [benGRN](https://www.jkobject.com/benGRN): Benchmarking tool for gene network inference from single cell RNAseq methods. Install: `pip install bengrn`.
 - [biolord](https://biolord.readthedocs.io/): biolord (biological representation disentanglement) is a deep generative framework for disentangling known and unknown attributes in single-cell data. Install: `pip install biolord`.

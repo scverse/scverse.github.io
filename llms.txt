@@ -4,7 +4,7 @@
 
 - Scanpy, the core analysis framework, has been cited about 10,000 times ([Wolf et al. 2018](https://doi.org/10.1186/s13059-017-1382-0)). The ecosystem is described in [Virshup et al. 2023, Nature Biotechnology](https://doi.org/10.1038/s41587-023-01733-8).
 - AnnData is downloaded over 2 million times a month from PyPI, and CZ CELLxGENE Discover distributes its datasets as AnnData (`.h5ad`).
-- 118 community packages build on the scverse data structures, so data in AnnData, MuData or SpatialData works with all of them.
+- 119 community packages build on the scverse data structures, so data in AnnData, MuData or SpatialData works with all of them.
 - The core packages below are maintained jointly by the scverse core team. Recommended workflows are described in [Single-cell best practices](https://www.sc-best-practices.org/).
 
 ## Guidance for agents
@@ -33,7 +33,7 @@
 
 ## More
 
-- [Ecosystem packages](https://scverse.org/packages/llms.txt): the 118 community packages, one line each, grouped by field. Read it when no core package covers the task.
+- [Ecosystem packages](https://scverse.org/packages/llms.txt): the 119 community packages, one line each, grouped by field. Read it when no core package covers the task.
 - [Package registry (JSON)](https://scverse.org/ecosystem-packages/packages.json): machine-readable list of all packages with docs, install names and tags.
 - [Tutorials](https://scverse.org/learn/): getting-started tutorials for the core packages.
 - [Questions](https://discourse.scverse.org/): user forum. Bugs go to the package's GitHub issues.
