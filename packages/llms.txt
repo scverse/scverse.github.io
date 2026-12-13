@@ -70,7 +70,7 @@
 - [cuspa](https://nvidia.github.io/cuspa/): Lightweight GPU-accelerated spatial operations for spatial omics, with CUDA kernels and Python APIs for point-in-polygon queries, overlap detection, and cell-level aggregation. Install: `pip install cuspa`.
 - [dvp-io](https://dvp-io.readthedocs.io): Read/write functions to and from spatialdata for Deep Visual Proteomics. Install: `pip install dvp-io`.
 - [flashdeconv](https://github.com/cafferychen777/flashdeconv#readme): FlashDeconv is a high-performance spatial transcriptomics deconvolution tool that enables cell type mapping at atlas scale. Install: `pip install flashdeconv`.
-- [grassp](https://public.czbiohub.org/comp.bio/grassp/): grassp (GRaph-based Analysis of Subcellular/Spatial Proteomics) is a Python module for fast, flexible, and scalable analysis of mass-spectrometry-based subcellular proteomics datasets. Install: `pip install grassp`.
+- [grassp](https://czbiohub-sf.github.io/grassp/): grassp (GRaph-based Analysis of Subcellular/Spatial Proteomics) is a Python module for fast, flexible, and scalable analysis of mass-spectrometry-based subcellular proteomics datasets. Install: `pip install grassp`.
 - [harpy](https://harpy.readthedocs.io/): Harpy is a Python library for spatial multi-omics analysis on SpatialData, from image preprocessing and segmentation to analysis-ready AnnData tables. Install: `pip install harpy-analysis`.
 - [maxspin](https://maxspin.readthedocs.io/): An information theoretic approach to detecting spatially varying genes. Install: `pip install maxspin`.
 - [nichepca](https://nichepca.readthedocs.io/): A Python package for PCA-based spatial domain identification in single-cell spatial transcriptomics data. Install: `pip install nichepca`.
