@@ -15,9 +15,11 @@
     </filter>
   </defs>
   <style>
-    @media (prefers-color-scheme: dark) {
-      #scverse-bg { fill: #1a2440; }
-      #return { stroke: oklch(14.4% .005 245); }
+    /* Renderers without light-dark() (librsvg, resvg) skip this and keep the light-mode colours */
+    @supports (color: light-dark(#000, #fff)) {
+      svg { color-scheme: light dark; }
+      #scverse-bg { fill: light-dark(#e6edfc, #1a2440); }
+      #return { stroke: light-dark(#ffffff, oklch(14.4% .005 245)); }
     }
   </style>
   <circle id="scverse-bg" cx="320" cy="410" r="240" fill="#e6edfc"></circle>
