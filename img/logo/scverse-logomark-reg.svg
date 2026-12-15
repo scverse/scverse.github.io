@@ -9,7 +9,7 @@
       }
 
       .st0 {
-        fill: light-dark(#000, #fff);
+        fill: #000;
         isolation: isolate;
       }
 
@@ -18,9 +18,20 @@
       }
 
       .st1, .st2, .st3 {
-        stroke: light-dark(#000, #fff);
+        stroke: #000;
         stroke-linejoin: round;
         stroke-width: 1px;
+      }
+
+      /* Renderers without light-dark() (librsvg, resvg) skip this and keep the black above */
+      @supports (color: light-dark(#000, #fff)) {
+        .st0 {
+          fill: light-dark(#000, #fff);
+        }
+
+        .st1, .st2, .st3 {
+          stroke: light-dark(#000, #fff);
+        }
       }
 
       .st2 {
@@ -29,6 +40,13 @@
 
       .st3 {
         fill: #b4b4b4;
+      }
+
+      /* Below ~94px the outline (1/93.6 of the width) gets thinner than a pixel and antialiases to mush */
+      @media (max-width: 93px) {
+        .st1, .st2, .st3 {
+          vector-effect: non-scaling-stroke;
+        }
       }
     </style>
   </defs>

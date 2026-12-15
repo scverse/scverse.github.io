@@ -3,6 +3,8 @@
     xmlns="http://www.w3.org/2000/svg"
     xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve"
     xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <!-- Below ~91px the outline gets thinner than a pixel and antialiases to mush -->
+    <style>@media (max-width: 90px) { path { vector-effect: non-scaling-stroke; } }</style>
     <g id="Ebene_3">
         <g>
             <path d="M 35,89.6 C 12.696563,86.222622 4.4,69.7 4.4,69.7 15.2,86.6 47.406831,78.910234 57.3,72.3 69.70684,64.010228 65.2,57 64,54.2 c 5.4,7.2 5.416629,23.51809 -1,29.4 -5.583426,5.11814 -15.303406,7.922627 -28,6 z" style="fill:#61DBE8;fill-rule:nonzero;stroke:#000;stroke-width:1px;"/>

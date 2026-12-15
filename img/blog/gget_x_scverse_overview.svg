@@ -8,15 +8,17 @@
     </filter>
   </defs>
   <style>
-    @media (prefers-color-scheme: dark) {
-      #scverse-bg { fill: #1a2440; }
-      #dbs-bg { fill: #151c2d; stroke: #2c3a5c; }
-      #dbs-title { fill: #c4d0ea; }
-      .pill rect { fill: #1e2740; stroke: #34446a; }
-      .pill text { fill: #e3e9f7; }
-      #more rect { fill: #1c2a4a; }
-      #more text { fill: #c4d0ea; }
-      #return { stroke: oklch(14.4% .005 245); }
+    /* Renderers without light-dark() (librsvg, resvg) skip this and keep the light-mode colours */
+    @supports (color: light-dark(#000, #fff)) {
+      svg { color-scheme: light dark; }
+      #scverse-bg { fill: light-dark(#e6edfc, #1a2440); }
+      #dbs-bg { fill: light-dark(#ffffff, #151c2d); stroke: light-dark(#c4d4f1, #2c3a5c); }
+      #dbs-title { fill: light-dark(#3a4a6b, #c4d0ea); }
+      .pill rect { fill: light-dark(#ffffff, #1e2740); stroke: light-dark(#dce5f4, #34446a); }
+      .pill text { fill: light-dark(#1e2a47, #e3e9f7); }
+      #more rect { fill: light-dark(#eef4ff, #1c2a4a); }
+      #more text { fill: light-dark(#6f8bcd, #c4d0ea); }
+      #return { stroke: light-dark(#ffffff, oklch(14.4% .005 245)); }
     }
   </style>
 
