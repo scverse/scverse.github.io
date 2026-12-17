@@ -72,6 +72,7 @@
 - [flashdeconv](https://github.com/cafferychen777/flashdeconv#readme): FlashDeconv is a high-performance spatial transcriptomics deconvolution tool that enables cell type mapping at atlas scale. Install: `pip install flashdeconv`.
 - [grassp](https://czbiohub-sf.github.io/grassp/): grassp (GRaph-based Analysis of Subcellular/Spatial Proteomics) is a Python module for fast, flexible, and scalable analysis of mass-spectrometry-based subcellular proteomics datasets. Install: `pip install grassp`.
 - [harpy](https://harpy.readthedocs.io/): Harpy is a Python library for spatial multi-omics analysis on SpatialData, from image preprocessing and segmentation to analysis-ready AnnData tables. Install: `pip install harpy-analysis`.
+- [Laminar](https://elihei2.github.io/laminar/docs/): Laminar computes tissue embedding fields for imaging-based spatial transcriptomics: one contextual embedding for every measured transcript. Install: `pip install laminar-bio`.
 - [maxspin](https://maxspin.readthedocs.io/): An information theoretic approach to detecting spatially varying genes. Install: `pip install maxspin`.
 - [nichepca](https://nichepca.readthedocs.io/): A Python package for PCA-based spatial domain identification in single-cell spatial transcriptomics data. Install: `pip install nichepca`.
 - [novae](https://prism-oncology.github.io/novae/): Graph-based foundation model for spatial transcriptomics data. Install: `pip install novae`.
