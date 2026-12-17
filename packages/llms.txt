@@ -119,6 +119,13 @@
 - [pychromVAR](https://pychromvar.readthedocs.io/): A python pacakge for chromVAR. Install: `pip install pychromvar`.
 - [sincei](https://sincei.readthedocs.io/): sincei provides a flexible, easy-to-use command-line interface and python API to work with single-cell epigenomics data directly from BAM files. Install: `pip install sincei`.
 
+## Imaging
+
+- [LazySlide](https://lazyslide.readthedocs.io/): LazySlide is a Python framework for whole slide image (WSI) analysis that integrates with the scverse ecosystem. Install: `pip install lazyslide`.
+- [mantispy](https://mantispy.readthedocs.io/): mantispy brings Cell Painting and other image-based profiling data into the scverse ecosystem, from reading what a pipeline wrote through quality control, normalization and batch correction to calling hits and evaluating what survived. Install: `pip install mantispy`.
+- [PathML](https://pathml.readthedocs.io/): An open-source toolkit for computational pathology and machine learning. Install: `pip install pathml`.
+- [scallops](https://scallops.readthedocs.io): SCALLOPS (Scalable Library for Optical Pooled Screens) analyzes Optical Pooled Screens (OPS) imaging data at scale. Install: `pip install scallops`.
+
 ## Infrastructure
 
 - [Marsilea](https://marsilea.readthedocs.io): Marsilea is a declarative visualization library for composing complex, multi-panel figures such as annotated heatmaps, oncoprints and UpSet plots, where every side plot stays aligned with the main canvas under shared grouping, splitting and dendrogram-based reordering. Install: `pip install marsilea`.
@@ -138,12 +145,6 @@
 - [AlphaPeptTools](https://mannlabs.github.io/alphapepttools/index.html): AnnData-based downstream proteomics analysis package with comprehensive support of search engine report formats. Install: `pip install alphapepttools`.
 - [flowsom](https://flowsom.readthedocs.io/): The complete FlowSOM package known from R, now available in Python!. Install: `conda install -c conda-forge flowsom`.
 - [scyan](https://prism-oncology.github.io/scyan/): Biology-driven deep generative model for cell-type annotation in cytometry. Install: `pip install scyan`.
-
-## Imaging
-
-- [LazySlide](https://lazyslide.readthedocs.io/): LazySlide is a Python framework for whole slide image (WSI) analysis that integrates with the scverse ecosystem. Install: `pip install lazyslide`.
-- [mantispy](https://mantispy.readthedocs.io/): mantispy brings Cell Painting and other image-based profiling data into the scverse ecosystem, from reading what a pipeline wrote through quality control, normalization and batch correction to calling hits and evaluating what survived. Install: `pip install mantispy`.
-- [PathML](https://pathml.readthedocs.io/): An open-source toolkit for computational pathology and machine learning. Install: `pip install pathml`.
 
 ## Adaptive immune cell receptor
 
