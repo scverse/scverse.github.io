@@ -23,6 +23,7 @@
 - [DRVI](https://drvi.readthedocs.io/): DRVI is a tool for the unsupervised disentanglement and integration of single-cell omics. Install: `pip install drvi-py`.
 - [eschr](https://eschr.readthedocs.io/): ESCHR is an ensemble clustering method that provides hard clustering along with uncertainty scores and soft clustering outputs for enhanced interpretability. Install: `pip install eschr`.
 - [fava](https://github.com/mikelkou/fava/blob/main/README.md): FAVA uses Variational Autoencoders to infer functional associations from large-scale scRNA-seq (and proteomics) data. Install: `pip install favapy`.
+- [ggml-ot](https://ggml-ot.readthedocs.io/page/): ggml-ot enables supervised optimal transport for classification, clustering and embedding of patient-level single-cell data across conditions, disease states and treatments. Install: `pip install ggml-ot`.
 - [GPTBioInsightor](https://gptbioinsightor.readthedocs.io/): GPTBioInsightor is a tool designed for single-cell data analysis, particularly beneficial for newcomers to a biological field or those in interdisciplinary areas who may lack sufficient biological background knowledge. Install: `pip install gptbioinsightor`.
 - [gssnng](https://gssnng.readthedocs.io/): Single-cell gene set scoring with nearest neighbor graph smoothed data. Install: `pip install gssnng`.
 - [hotspot](https://hotspot.readthedocs.io/): Hotspot is a tool for identifying informative genes (and gene modules) in a single-cell dataset. Install: `pip install hotspotsc`.
