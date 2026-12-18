@@ -17,6 +17,7 @@
 - [cellxgene](https://docs.cellxgene.cziscience.com/): CZ CELLxGENE Annotate (pronounced “cell-by-gene”) is an interactive data explorer for single-cell datasets, such as those coming from the Human Cell Atlas. Install: `pip install cellxgene`.
 - [Cirrocumulus](https://cirrocumulus.readthedocs.io/): Cirrocumulus is an interactive visualization tool for large-scale single-cell genomics data. Install: `pip install cirrocumulus`.
 - [clone2vec](https://clone2vec.readthedocs.io/): clone2vec is a Python package for analysis of lineage tracing coupled with single-cell RNA-Seq. Install: `pip install clone2vec`.
+- [CloneTrast](https://clonetrast.readthedocs.io/): CloneTrast is a contrastive learning framework for revealing pan-cancer clonal niches of T cells from scRNA-seq without requiring paired scTCR-seq. Install: `pip install clonetrast`.
 - [delnx](https://delnx.readthedocs.io/): delnx is a python package for differential expression analysis of (single-cell) genomics data. Install: `pip install delnx`.
 - [DOTools_py](https://dotools-py.readthedocs.io/): Convenient and user-friendly package to streamline common workflows in single-cell RNA sequencing data analysis with improved visualisation. Install: `pip install DOtools-py`.
 - [DoubletDetection](https://doubletdetection.readthedocs.io/): DoubletDetection is a Python3 package to detect doublets (technical errors) in single-cell RNA-seq count matrices. Install: `pip install doubletdetection`.
