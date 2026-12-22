@@ -19,7 +19,7 @@ repos:
         files: ^(scripts/logo_pngs\.py|static/img/logo/scverse-.*)$
         pass_filenames: false
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.10.2
+    rev: v3.10.3
     hooks:
       - id: prettier
         additional_dependencies:
@@ -27,12 +27,12 @@ repos:
           - prettier-plugin-go-template
   # Markdown isn’t formatted by prettier or biome (see .prettierignore and biome.jsonc); flavor in panache.toml
   - repo: https://github.com/jolars/panache-pre-commit
-    rev: v3.20.0
+    rev: v3.21.0
     hooks:
       - id: panache-format
   # Biome formats and lints what has no Go templates (see biome.jsonc and .prettierignore)
   - repo: https://github.com/biomejs/pre-commit
-    rev: v2.6.10
+    rev: v2.6.11
     hooks:
       - id: biome-check
         files: "" # the hook’s default omits .scss; biome.jsonc’s `files.includes` decides
