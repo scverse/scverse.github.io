@@ -10,6 +10,9 @@ enableRobotsTXT = true
 
 [params]
 images = ["img/scverse-social-card.png"]
+# Holiday greetings (strip above the header, card on the homepage) are shown until this moment.
+# Builds after it leave them out, and main.ts hides them in pages built before it.
+holiday_until = "2027-01-04T00:00:00+01:00"
 description = "Foundational tools for omics data in the life sciences"
 
 # Governance documents, listed in the header's About menu and the footer's Governance column.

@@ -347,6 +347,63 @@ body > header {
     align-self: center;
 }
 
+// Holiday greeting above the header, with a string of lights in the package colours
+.holiday-strip {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+    padding: 0.5rem 1rem;
+    background: var(--cta-bg);
+    color: var(--cta-fg);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.holiday-lights {
+    display: inline-flex;
+    gap: 0.35rem;
+
+    i {
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 50%;
+        animation: holiday-twinkle 2.4s ease-in-out infinite;
+    }
+
+    i:nth-child(1) {
+        background: var(--scverse-gold);
+    }
+    i:nth-child(2) {
+        background: var(--scanpy-cerise);
+        animation-delay: -0.5s;
+    }
+    i:nth-child(3) {
+        background: var(--muon-aquamarine);
+        animation-delay: -1s;
+    }
+    i:nth-child(4) {
+        background: var(--anndata-orange);
+        animation-delay: -1.5s;
+    }
+    i:nth-child(5) {
+        background: var(--scvi-tools-yellow);
+        animation-delay: -2s;
+    }
+
+    @include media-down(md) {
+        display: none;
+    }
+}
+
+@keyframes holiday-twinkle {
+    50% {
+        opacity: 0.35;
+    }
+}
+
 // Grows to push the footer down, and centres the page’s column
 .site-main {
     width: 100%;

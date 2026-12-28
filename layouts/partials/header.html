@@ -1,3 +1,10 @@
+{{ if and (not .IsHome) (lt now.Unix (time site.Params.holiday_until).Unix) }}
+  <div class="holiday-strip" data-until="{{ site.Params.holiday_until }}" data-pagefind-ignore>
+    <span class="holiday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span>Happy holidays and a happy new year from everyone at scverse!</span>
+    <span class="holiday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+  </div>
+{{ end }}
 <div class="container" data-pagefind-ignore>
   <nav class="navbar lg:navbar-expand">
     <a class="navbar-brand" href="/">
