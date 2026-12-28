@@ -1,0 +1,21 @@
+{{ if lt now.Unix (time site.Params.holiday_until).Unix }}
+  <div class="chip-announcement" data-until="{{ site.Params.holiday_until }}">
+    <div class="holiday-card">
+      {{/* Dots in the package colours, scattered deterministically */}}
+      <svg class="holiday-dots" viewBox="0 0 1000 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        {{ range $i := seq 0 69 }}
+          <circle
+            cx="{{ mod (mul $i 389) 1000 }}"
+            cy="{{ mod (add (mul $i $i 7) (mul $i 29)) 140 }}"
+            r="{{ add 2 (mod (div $i 3) 4) }}"
+            data-hue="{{ mod (add $i (div $i 8)) 8 }}"
+          />
+        {{ end }}
+      </svg>
+      <div class="holiday-card-text">
+        <div class="holiday-card-title">Season’s greetings and a happy 2027</div>
+        <p>From all of us at scverse: thank you for a wonderful year.</p>
+      </div>
+    </div>
+  </div>
+{{ end }}

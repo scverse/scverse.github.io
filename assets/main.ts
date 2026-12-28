@@ -28,6 +28,11 @@ if (toc && body) initTableOfContents(toc, body)
 const searchDialog = document.querySelector<HTMLDialogElement>("#search-dialog")
 if (searchDialog) initSearch(searchDialog)
 
+// Temporary banners (data-until="<ISO time>") disappear on time even if the site hasn’t been rebuilt
+for (const banner of document.querySelectorAll<HTMLElement>("[data-until]")) {
+  if (Date.now() >= Date.parse(banner.dataset.until ?? "")) banner.remove()
+}
+
 // Initialize interactive visualization if on home page
 const interactiveRoot = document.querySelector<HTMLElement>("#interactive-container")
 if (interactiveRoot) initInteractiveViz(interactiveRoot)
